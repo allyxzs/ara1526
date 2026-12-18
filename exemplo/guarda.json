@@ -1,0 +1,9 @@
+{
+ "pattern": "2-2-3",
+ "startDate": "2026-12-21",
+ "days": 28,
+ "homeAName": "Casa da Ana",
+ "homeBName": "Casa do Bruno",
+ "holidays": "2026-12-25,2027-01-01",
+ "holidayHome": "B"
+}
